@@ -24,7 +24,9 @@ https://raw.githubusercontent.com/k23450987/Rewrite/refs/heads/master/AdBlock/Yo
 ## 功能范围
 
 - `player` 和 `get_watch` 使用 `background_playback=true`。后台播放适用于脚本能识别的普通播放响应。画中画由 YouTube 与系统控制，脚本保留已有标记。可核对 [YouTube 的 iOS 画中画设置](https://support.google.com/youtube/answer/7552722?co=GENIE.Platform%3DiOS&hl=zh-Hans)。
-- `translation_enabled=false`，没有添加字幕或歌词翻译规则。原生字幕仍可手动使用。未启用频道屏蔽、隐藏 Shorts、画质调整或日志采样。
+- 本订阅没有字幕或歌词翻译开关，也不匹配字幕请求 `/api/timedtext`。原生字幕仍可手动使用。
+- [上游 Loon 插件](https://github.com/devchristian1337/loon-plugins/blob/f403d119058a2486c8bc7592d9104dbb8a5116a0/Plugins/YouTube.lpx#L15-L16)提供字幕翻译开关 `translation_enabled`（默认关闭）和目标语言 `translation_target`（简体中文或美式英语）。该版本没有歌词翻译功能。
+- 未启用频道屏蔽、隐藏 Shorts、画质调整或日志采样。
 - `player/ad_break` 单独匹配，`echo_response=true` 让上游脚本返回空的广告响应。普通 `player` 规则不匹配其子路径。
 - 沿用[旧配置](https://github.com/k23450987/Rewrite/blob/master/AdBlock/YoutubeAds.conf)的 5 条 QX 原生规则。移除旧版 JS 对底部导航和账号设置的改写。未移植 Loon 的空白视频响应、媒体采样或连接策略，未修改全局 UDP 设置。实际广告覆盖取决于客户端使用的接口。
 - 更新前可对照[参数读取](https://github.com/devchristian1337/loon-plugins/blob/f403d119058a2486c8bc7592d9104dbb8a5116a0/src/YouTube/response.js#L24-L61)和 [QX 的二进制接口](https://github.com/crossutility/Quantumult-X/blob/master/sample-bytes-rewrite.js)。固定版本已做本地模拟，真机仍需验证锁屏续播、画中画及连续切换视频。
