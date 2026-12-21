@@ -5,7 +5,7 @@ Quantumult X 重写配置。仅收录原订阅出现 404、规则不兼容，或
 | 维护范围 | 项目数 | 清单 |
 |---|---:|---|
 | 同时维护 JS 和配置 | 0 | [脚本托管情况](01-js-and-conf.md) |
-| 只维护配置 | 4 | [修复记录和来源](02-conf-only.md) |
+| 只维护配置 | 5 | [修复记录和来源](02-conf-only.md) |
 
 ## 订阅地址
 
@@ -17,7 +17,8 @@ Quantumult X 重写配置。仅收录原订阅出现 404、规则不兼容，或
 | StartUp | [StartUp.conf](https://raw.githubusercontent.com/k23450987/Script-Conf-Bak/main/QuantumultX/StartUp/conf/StartUp.conf) | [28 个地址](QuantumultX/StartUp/scripts/) |
 | Bilibili-Plus | [Bilibili-Plus.conf](https://raw.githubusercontent.com/k23450987/Script-Conf-Bak/main/QuantumultX/Bilibili-Plus/conf/Bilibili-Plus.conf) | [2 个地址](QuantumultX/Bilibili-Plus/scripts/) |
 | XiaoHongShu | [XiaoHongShu.conf](https://raw.githubusercontent.com/k23450987/Script-Conf-Bak/main/QuantumultX/XiaoHongShu/conf/XiaoHongShu.conf) | [1 个地址](QuantumultX/XiaoHongShu/scripts/) |
+| Spotify | [Spotify.conf](https://raw.githubusercontent.com/k23450987/Script-Conf-Bak/main/QuantumultX/Spotify/conf/Spotify.conf) | [6 个地址](QuantumultX/Spotify/scripts/) |
 
 每个项目独立存放在 [QuantumultX/](QuantumultX/) 下。`conf/` 存放订阅文件，`scripts/` 记录脚本来源。客户端直接下载远程脚本，无需手动复制 JS 或 Data 文件。
 
-配置保留原作者署名。[AllInOne](QuantumultX/AllInOne/) 源自 blackmatrix7 的 ios_rule_script，附带[上游许可](QuantumultX/AllInOne/LICENSE)。其余三项源自 ddgksf2013，具体贡献者见文件头。
+配置保留原作者署名。[AllInOne](QuantumultX/AllInOne/) 源自 blackmatrix7 的 ios_rule_script，附带[上游许可](QuantumultX/AllInOne/LICENSE)。StartUp、Bilibili-Plus 和 XiaoHongShu 源自 ddgksf2013。Spotify 采用 Amlabort 的配置，首页和播放页过滤脚本来自 YuTalk。
